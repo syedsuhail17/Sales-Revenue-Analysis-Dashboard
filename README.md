@@ -52,6 +52,6 @@ Step 3: Open the dashboard in your browser.
 An interactive dashboard that helps users understand sales performance and generate useful business insights.
 
 ## Developed By
-Shaik Salma Banu
+Syed Suhail Ahamed
 
-Department: Computer Science and Engineering
+Department: Artificial intelliengce And Data Science
